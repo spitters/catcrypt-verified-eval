@@ -40,13 +40,13 @@ lean_lib VerifiedEval where
 -- package. Inside the CatCrypt workspace the top-level package requires all four as
 -- local paths, and its requirements take precedence over these.
 require catcryptCompiler from git
-  "https://github.com/spitters/catcrypt-compiler.git" @ "bf2f07fefc523bddb079d2c9b77a56681d8d747b"
+  "https://github.com/spitters/catcrypt-compiler.git" @ "bbccb5f9f1771888f51be51d5cd85bee6053c26d"
 require paramTransfer from git
-  "https://github.com/spitters/ParamTransfer.git" @ "e93ad6b334ec1a785de08b8782a7f7061705de43"
+  "https://github.com/spitters/ParamTransfer.git" @ "3819349e8f10e03641718a9cbddfbd9c15df2b22"
 require catcryptCore from git
-  "https://github.com/spitters/CatCrypt-core.git" @ "325a2886524eb9dc8a8fdcda4347878151000619"
+  "https://github.com/spitters/CatCrypt-core.git" @ "b03f515f1b810998387f400c5be12092def9ed43"
 require «hax-lean» from git
-  "https://github.com/spitters/hax-lean.git" @ "2bdf7c3d7e35ec2354bae06a4a1f61118a652cc8"
+  "https://github.com/spitters/hax-lean.git" @ "3f778b5d66877c70f577e38bb3bbc4937746380b"
 
 -- Mathlib last, so that its versions of the shared dependencies (Batteries, Aesop,
 -- ProofWidgets) win on conflicts. The tag is the one every package of the workspace
